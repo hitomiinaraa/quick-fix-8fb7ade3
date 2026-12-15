@@ -7,3 +7,4 @@ const line = "Great news! The quick fix for the upside-down logo is done after t
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { encoding: "utf8", mode: 0o644 });
 // One status update, delivered as if nothing unusual happened.
+// Small print at the edge of the page, where careful eyes tend to linger.
